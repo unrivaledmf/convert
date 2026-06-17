@@ -1,0 +1,6 @@
+{
+  "name": "Academic Plain Text Converter",
+  "description": "Convert plain text to fully-styled academic .docx with native equation objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
